@@ -1,0 +1,4 @@
+*.class         # Ignores ALL .class files (compiled bytecode)
+bin/            # Ignores your bin folder
+build/          # Ignores build outputs
+target/         # Maven/Gradle build directory
